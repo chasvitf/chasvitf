@@ -15,6 +15,8 @@ Computer Engineering student at KMUTT, Bangkok. I build web apps, automation, AI
 | [บ้านขนมปัง](https://github.com/chasvitf/baankanompang) | Landing page for a fictional bakery: menu with prices, LINE ordering, auto dark mode; Lighthouse 96–100 in every category | [baankanompang.vercel.app](https://baankanompang.vercel.app) |
 | [SlipSheet](https://github.com/chasvitf/slipsheet) | Reads Thai transfer slips and receipts in the browser (Tesseract OCR + slip QR), files them into a ledger with categories and duplicate checks, copy to Google Sheets; 40/40 amounts on a 40-document test set | [live](https://slipsheet-th.vercel.app) |
 | [QuoteSheet](https://github.com/chasvitf/quotesheet) | Quotations and invoices as PDF from Google Sheets: Thai baht text, VAT 7 %, withholding tax, running numbers, quotation → invoice | [sample PDF](https://github.com/chasvitf/quotesheet/blob/main/docs/sample-quotation.pdf) |
+| [Novel Lock](https://github.com/chasvitf/novel-translator) | AI novel translator that keeps character and place names consistent with a locked glossary, many languages, runs on Gemini's free tier | [novel-th.vercel.app](https://novel-th.vercel.app) |
+| [Jongkiew](https://github.com/chasvitf/jongkiew) | Queue-booking web app for shops (Next.js): customers book real free slots, the shop checks in guests, sees daily totals and exports Excel; installable as an app | [jongkiew.vercel.app](https://jongkiew.vercel.app) |
 | OPC Price TH | One Piece Card Game prices in Thai baht: data from 3 Japanese sites refreshed every 3 days, 4,000+ cards | [opcprice.vercel.app](https://opcprice.vercel.app) |
 
 Tools I use most: Next.js, TypeScript, Python, Supabase, Google Apps Script, OpenCV / YOLO, ESP32 / Arduino, MQTT.
